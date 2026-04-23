@@ -1,5 +1,3 @@
 # cebs-devops
 test
 
-
-
